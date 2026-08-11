@@ -9,7 +9,7 @@
             <th style="width:10%">狀態</th>
         </tr>
         <?php
-        $ques=$Que->all(['main_id'=>0]);
+        $ques=$Que->all(['main_id'=>0,'sh'=>1]);
         foreach($ques as $idx => $que):
         ?>
         <tr>
