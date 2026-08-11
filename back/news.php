@@ -1,3 +1,4 @@
+<button onclick="location.href='?do=add_news'">新增文章</button>
 <form action="./api/edit_news.php" method="post">
     <table style="width:80%;margin:auto;">
         <tr class="ct ">

@@ -1,8 +1,8 @@
 <fieldset>
     <legend>目前位置：首頁 > 問卷調查</legend>
-    <table>
+        <table>
         <tr>
-            <th style="width:10%">編號</th>
+            <th style="width:10%;">編號</th>
             <th style="width:60%">問卷題目</th>
             <th style="width:10%">投票總數</th>
             <th style="width:10%">結果</th>
