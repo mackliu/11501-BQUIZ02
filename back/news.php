@@ -8,12 +8,12 @@
             <td style="width:10%">刪除</td>
         </tr>
         <?php
-        $all=$News->count();
+        $all=$News->count(['del'=>0]);
         $div=3;
         $pages=ceil($all/$div);
         $now=$_GET['p']??1;
         $start=($now-1)*$div;
-        $rows=$News->all(" limit $start,$div");
+        $rows=$News->all(['del'=>0]," limit $start,$div");
         foreach($rows as $idx => $row):
         ?>
         <tr class="ct">
