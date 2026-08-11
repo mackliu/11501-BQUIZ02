@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 520" width="1600" height="520"
+     preserveAspectRatio="xMidYMid slice" role="img" aria-label="健康促進網主視覺">
+  <defs>
+    <linearGradient id="bgSky" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%"   stop-color="#0f766e"/>
+      <stop offset="45%"  stop-color="#0d9488"/>
+      <stop offset="100%" stop-color="#075985"/>
+    </linearGradient>
+    <radialGradient id="glowA" cx="20%" cy="18%" r="55%">
+      <stop offset="0%" stop-color="#5eead4" stop-opacity=".75"/>
+      <stop offset="100%" stop-color="#5eead4" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowB" cx="85%" cy="12%" r="45%">
+      <stop offset="0%" stop-color="#bef264" stop-opacity=".45"/>
+      <stop offset="100%" stop-color="#bef264" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowC" cx="70%" cy="95%" r="60%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity=".45"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dots" width="26" height="26" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="2" fill="#ffffff" opacity=".18"/>
+    </pattern>
+    <linearGradient id="fadeDots" x1="1" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fff" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <mask id="dotMask">
+      <rect x="1040" y="0" width="560" height="330" fill="url(#fadeDots)"/>
+    </mask>
+  </defs>
+
+  <rect width="1600" height="520" fill="url(#bgSky)"/>
+  <rect width="1600" height="520" fill="url(#glowA)"/>
+  <rect width="1600" height="520" fill="url(#glowB)"/>
+  <rect width="1600" height="520" fill="url(#glowC)"/>
+  <rect x="1040" y="0" width="560" height="330" fill="url(#dots)" mask="url(#dotMask)"/>
+
+  <!-- 心電圖脈搏線：貫穿主視覺 -->
+  <path d="M-20 300 H300 l46-88 62 176 54-132 40 60 34-26 h160 l40 74 52-140 46 96 38-40h240l60 92 54-128 44 66h420"
+        fill="none" stroke="#ffffff" stroke-opacity=".28" stroke-width="5"
+        stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="742" cy="264" r="11" fill="#ffffff" opacity=".85"/>
+  <circle cx="742" cy="264" r="24" fill="#ffffff" opacity=".18"/>
+
+  <!-- 抽象活動剪影：健走 / 綠意 -->
+  <g opacity=".16" fill="#ffffff">
+    <circle cx="1268" cy="352" r="20"/>
+    <path d="M1252 380h34l24 62-18 8-22-46-30 66-18-8z"/>
+    <path d="M1230 396l30-16 8 16-30 16z"/>
+  </g>
+
+  <!-- 底部波浪 -->
+  <path d="M0 392c180 52 330-30 520-16s300 84 500 62 380-92 580-58v140H0z" fill="#ffffff" opacity=".10"/>
+  <path d="M0 434c200 46 340-24 540-8s310 74 520 52 340-70 540-42v84H0z" fill="#ffffff" opacity=".16"/>
+  <path d="M0 480c220 40 360-16 560 0s320 56 520 36 320-48 520-24v28H0z" fill="#ffffff" opacity=".30"/>
+</svg>
